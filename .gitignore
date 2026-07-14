@@ -1,0 +1,24 @@
+# Java后端
+server/target/
+server/.idea/
+server/*.iml
+server/src/main/resources/application-dev.yml
+server/logs/
+server/.mvn
+server/mvnw
+server/mvnw.cmd
+
+# Vue前端
+web/node_modules/
+web/dist/
+web/.vite/
+web/.idea/
+web/*.log
+web/.DS_Store
+
+# IDE通用
+.idea/
+.vscode/
+*.class
+*.zip
+*.rar
